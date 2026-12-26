@@ -27,3 +27,8 @@ Si prefieres que lo armemos contigo en tus cuentas, empieza por el
 diagnóstico: gabrielneuman.com/diagnostico/?utm_source=skill-gratis&utm_campaign=crear-agente
 
 Gabriel Neuman · gabrielneuman.com
+
+## Licencia
+
+MIT No Attribution: úsala, cámbiala y compártela sin pedir permiso y sin
+mencionarnos. Para proponer un cambio a este repo, lee [CONTRIBUTING.md](CONTRIBUTING.md).
