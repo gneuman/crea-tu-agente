@@ -30,5 +30,5 @@ Gabriel Neuman · gabrielneuman.com
 
 ## Licencia
 
-MIT No Attribution: úsala, cámbiala y compártela sin pedir permiso y sin
-mencionarnos. Para proponer un cambio a este repo, lee [CONTRIBUTING.md](CONTRIBUTING.md).
+MIT: úsala, cámbiala y compártela sin pedir permiso. Lo único que pide es
+conservar el aviso de la licencia con el nombre de Gabriel Neuman en tu copia. Para proponer un cambio a este repo, lee [CONTRIBUTING.md](CONTRIBUTING.md).

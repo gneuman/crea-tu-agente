@@ -2,8 +2,8 @@
 
 ## Usarla es libre
 
-Clónala, cópiala, cámbiala, véndela o úsala con tus clientes. No necesitas pedir
-permiso ni mencionar a nadie (licencia MIT No Attribution).
+Clónala, cópiala, cámbiala, véndela o úsala con tus clientes sin pedir permiso.
+Solo conserva el archivo `LICENSE` con el nombre de Gabriel Neuman (licencia MIT).
 
 ## Cambiar este repo pasa por revisión
 
